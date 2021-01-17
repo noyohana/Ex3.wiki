@@ -14,7 +14,7 @@ In this project, we were required to compare between there main methods in the p
 - connected component
 The comparison was between the Java implementation of directed weighted graph, python implementation, and the networkx library implementation (of these methods) in python. 
 
-# A graph showing the run times in the various realizations
+# A graph showing the run times in the different implementations
 
 ![](https://github.com/noyohana/Ex3/blob/main/comparison.png)
 
