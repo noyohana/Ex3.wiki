@@ -23,3 +23,5 @@ The comparison was between the Java implementation of directed weighted graph, p
 ![](https://github.com/noyohana/Ex3/blob/main/table.png)
 
 From the graph above we can assume that the methods we secluded compare between, the python implementation was more efficient because we used similar algorithms to built both of the methods and the running time of the python project were shorter
+
+We run the projects computer with CPU: intel i7 and RAM:16G
